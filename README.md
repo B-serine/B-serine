@@ -33,7 +33,7 @@ AI engineering student at **ENSIA**. I build end-to-end: from deep learning, com
 
 <div align="center">
 
-![DevFest 2025](https://img.shields.io/badge/DevFest%202025-6C63FF?style=for-the-badge)
+![AiFest 2025](https://img.shields.io/badge/AiFest%202025-6C63FF?style=for-the-badge)
 ![Eunioa 2026 Winners](https://img.shields.io/badge/Eunioa%202026%20(Winners)-FFD700?style=for-the-badge)
 ![Technocraft 2026](https://img.shields.io/badge/Technocraft%202026-00D9FF?style=for-the-badge)
 ![Forsa 2025](https://img.shields.io/badge/Forsa%202025-FF6B9D?style=for-the-badge)
