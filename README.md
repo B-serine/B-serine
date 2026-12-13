@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Serine%20Boutiche&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32"/>
@@ -30,13 +29,14 @@ AI engineering student at **ENSIA**. I build end-to-end: from deep learning, com
 | 🧬 **AI Research Intern** – Face Image Enhancement & Kinship Verification | CDTA, Algeria | Oct 2026 |
 | 🛰️ **GeoAI & Remote Sensing Intern** – *FireWatch-DZ*, daily forest fire monitoring | Algerian Space Agency (ASAL) | Sep – Oct 2026 |
 
-### 🏆 Hackathons
+### 🏆 Hackathons & Datathons
 
 <div align="center">
 
-![MobAI](https://img.shields.io/badge/MobAI-6C63FF?style=for-the-badge)
-![Forsa](https://img.shields.io/badge/Forsa-FF6B9D?style=for-the-badge)
-![Technocraft](https://img.shields.io/badge/Technocraft-00D9FF?style=for-the-badge)
+![DevFest 2025](https://img.shields.io/badge/DevFest%202025-6C63FF?style=for-the-badge)
+![Eunioa 2026 Winners](https://img.shields.io/badge/Eunioa%202026%20(Winners)-FFD700?style=for-the-badge)
+![Technocraft 2026](https://img.shields.io/badge/Technocraft%202026-00D9FF?style=for-the-badge)
+![Forsa 2025](https://img.shields.io/badge/Forsa%202025-FF6B9D?style=for-the-badge)
 
 </div>
 
